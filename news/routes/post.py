@@ -34,10 +34,10 @@ class Post(View):
         if avatar:
             content_type = avatar.content_type.split('/')[-1]
             image_key = slug + f'.{content_type}'
-            image_url = f'https://pub-02de1e7975ba4bd08a7156501af173bd.r2.dev/news_photos/{image_key}'
+            image_url = f'https://media.updates247.ng/news_photos/{image_key}'
         
         else:
-            image_url = f'https://pub-02de1e7975ba4bd08a7156501af173bd.r2.dev/news_photos/default.jpg'
+            image_url = f'https://media.updates247.ng/news_photos/default.jpg'
 
         if not header or not content or not category:
             messages.error(request, "All fields are required.")
